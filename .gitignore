@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 运行输出（可按需取消注释保留部分）
+outputs/
+
+# 大文件/临时文件（可选）
+# *.xlsx
+# *.pdf
+# *.docx
+~$*
+
+# 系统
+.DS_Store
+Thumbs.db
