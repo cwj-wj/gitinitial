@@ -1,0 +1,11 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-ant-oat01-xuvyq-eLXAZ45g2ur76zZ9IFXmWkAALMvLCqNZdg3RcXSDrdN9pDhGvACom7woPLSzehfUu_eUjDRR5Qu6nfzZduPhZqsAA",
+    "ANTHROPIC_BASE_URL": "https://code.newcli.com/claude/ultra",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}

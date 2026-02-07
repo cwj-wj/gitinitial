@@ -1,0 +1,66 @@
+scenarios:
+- name: 冬季
+  env_temp_c: 5
+  drive_kwh_per_km: 0.57
+  cool_kw: 0.6
+  capacity_kwh: 53.5
+  battery_cycle_factor: 1.0
+- name: 春秋
+  env_temp_c: 15
+  drive_kwh_per_km: 0.52
+  cool_kw: 1.55
+  capacity_kwh: 57
+  battery_cycle_factor: 1.0
+- name: 常温
+  env_temp_c: 22
+  drive_kwh_per_km: 0.5
+  cool_kw: 2.5
+  capacity_kwh: 60
+  battery_cycle_factor: 1.0
+- name: 夏季
+  env_temp_c: 35
+  drive_kwh_per_km: 0.64
+  cool_kw: 3
+  capacity_kwh: 65
+  battery_cycle_factor: 1.0
+soc_strategies:
+- 0.5
+- 0.6
+- 0.7
+- 0.75
+- 0.8
+- 0.85
+- 0.9
+- 1.0
+base_params:
+  battery_kwh: 80
+  veh_capacity_kg: 2000
+  speed_kmph: 40
+  charge_rate_kw: 70
+  electricity_price: 1.04
+  fixed_cost_per_vehicle: 200
+  coolant_cost_per_kwh: 0.8
+  product_price_per_kg: 10
+  spoil_rate_per_h: 0.0015
+  early_penalty_per_h: 13
+  late_penalty_per_h: 18
+  min_reserve_soc: 0.2
+  max_vehicles: 8
+  crr_t_percent: 80
+  battery_new_price: 50000
+  battery_used_price: 5579
+  battery_cycle_life: 2000
+  battery_use_years: 8
+  battery_depr_rate: 0.2
+  discount_rate: 0.06
+  body_area_m2: 44
+  thermal_conductivity: 0.4
+  leak_coeff: 0.2
+  cargo_temp_c: 0
+  unload_speed_t_per_h: 1.5
+  dp_soc_step: 0.1
+  dp_time_step_min: 10
+  charge_dp: true
+  charge_dp_top_k: 1
+  charge_dp_in_aco: false
+  infeasible_penalty: 1000000000000.0
